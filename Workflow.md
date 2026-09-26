@@ -59,7 +59,7 @@ It prints `func_X: MATCH` or `func_X: N diff` with a side-by-side listing (left 
 
 ## 4. Put it into text.c
 
-If you used localdecomp's Save at score 0, this is done. By hand:
+If you used localdecomp's Save at score 0, this is done. If you need to do it by hand:
 
 1. Replace the function's `INCLUDE_ASM` line with the block, wrapped in markers so localdecomp can find it:
 
