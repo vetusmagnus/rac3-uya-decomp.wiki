@@ -70,7 +70,7 @@ When the function matches, move its flags to a single-function override in `text
 
 ## CI
 
-`.github/workflows/build-and-report.yml` runs on pushes to `main`, on the maintainer's self-hosted Windows runner that has the toolchain and retail files. It builds, requires `MATCH`, and uploads an objdiff progress report. It does not run on pull requests from forks (the runner holds copyrighted files and must not run untrusted code), so reviewers build PRs locally.
+`.github/workflows/build-and-report.yml` runs on pushes to `main`, on the maintainer's self-hosted Windows runner that has the toolchain and retail files. It builds, requires `MATCH`, and uploads an objdiff progress report. It does not run on pull requests from forks, so reviewers build PRs locally.
 
 ## Level overlays
 
